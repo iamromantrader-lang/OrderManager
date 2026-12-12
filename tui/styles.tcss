@@ -1,0 +1,153 @@
+Screen {
+    background: #10141d;
+    color: #e8edf8;
+}
+
+AppHeader {
+    height: 4;
+    background: #1b2230;
+    border-bottom: heavy #485c80;
+    padding: 0 2;
+}
+
+AppHeader Horizontal { height: 100%; align-vertical: middle; }
+#app-title {
+    width: 2fr;
+    color: #d7efff;
+    background: #253e61;
+    border-left: heavy #69c5ff;
+    padding: 0 2;
+    text-style: bold;
+    content-align: left middle;
+}
+#app-version { width: 1fr; color: #bc9cff; text-align: center; content-align: center middle; }
+#db-status { width: 1fr; color: #79d6ac; text-align: right; }
+
+#home-content, .section-content { padding: 1 2; height: 1fr; }
+#metric-row { height: 7; }
+.analytics-metrics { height: 6; }
+.metric {
+    width: 1fr;
+    height: 6;
+    margin: 0 1 0 0;
+    padding: 0;
+    background: #202a3a;
+    border: round #40506a;
+    text-style: bold;
+    align: center middle;
+    overflow: hidden;
+}
+#metric-row .metric { height: 7; }
+.metric-label { height: 1; color: #aab9cf; text-align: center; text-style: bold; }
+.metric-digits {
+    height: 3;
+    width: 100%;
+    color: #f0f7ff;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    content-align: center middle;
+}
+.metric-compact-value { display: none; }
+.metric.metric-tight .metric-digits { display: none; }
+.metric.metric-tight .metric-compact-value {
+    display: block;
+    height: 2;
+    color: #ffffff;
+    text-align: center;
+    text-style: bold;
+    content-align: center middle;
+}
+.accent-blue { border: round #63baff; }
+.accent-violet { border: round #a888ff; }
+.accent-green { border: round #65d8a2; }
+.accent-amber { border: round #edbd6b; }
+
+#nav-grid {
+    layout: grid;
+    grid-size: 2 2;
+    grid-gutter: 1 2;
+    height: 13;
+    margin-bottom: 1;
+}
+.nav-card {
+    width: 100%;
+    height: 6;
+    background: #202a3a;
+    color: #e8edf8;
+    text-style: bold;
+}
+.nav-card:focus { background: #34425e; }
+.nav-card:hover, .nav-card:focus {
+    background: #38547b;
+    border: heavy #eaf5ff;
+    color: #ffffff;
+    text-style: bold;
+}
+.section-title { height: 2; color: #83caff; text-style: bold; }
+.section-hint { height: 2; color: #8c9bb3; }
+#recent { height: 1fr; min-height: 5; }
+.empty-state {
+    height: 2;
+    color: #91a5bd;
+    text-align: center;
+    background: #1a2433;
+    border-left: solid #657b9b;
+    padding: 0 1;
+}
+#recent-empty { display: none; }
+.table-empty { display: none; }
+#status-line {
+    height: 2;
+    padding: 0 2;
+    background: #1b2230;
+    color: #8fcdb3;
+    border-top: solid #39465f;
+}
+
+.search-row { height: 4; }
+.search-row Input { width: 2fr; }
+.search-row Button, .search-row Label { width: 1fr; margin-left: 1; }
+.section-content DataTable { height: 1fr; min-height: 5; }
+ActionBar { height: 4; }
+ActionBar Horizontal { height: 3; }
+ActionBar Button { margin-right: 1; }
+#bars { height: 12; overflow-y: auto; color: #75d8ae; }
+#diagnostics { height: 9; padding: 1 2; border: round #63baff; margin-bottom: 1; }
+SystemScreen Button { margin-bottom: 1; }
+
+.dialog-box {
+    width: 64;
+    max-width: 90%;
+    height: auto;
+    max-height: 90%;
+    padding: 1 2;
+    background: #222c3c;
+    border: round #83b9ff;
+    align: center middle;
+}
+.dialog-box Input, .dialog-box Select { margin: 1 0; }
+.dialog-box Button { margin: 1 0 0 0; }
+#form-error { color: #ff9a8f; min-height: 1; }
+ModalScreen { align: center middle; background: #070a10 75%; }
+
+Screen.-compact #app-version { display: none; }
+Screen.-compact #nav-grid { grid-gutter: 0 1; }
+Screen.-compact .section-hint { display: none; }
+Screen.-short AppHeader { height: 3; }
+Screen.-short #home-content { padding: 0 1; }
+Screen.-short #metric-row { height: 5; }
+Screen.-short #metric-row .metric { height: 5; padding: 0; }
+Screen.-short .metric-digits { display: none; }
+Screen.-short .metric-compact-value {
+    display: block;
+    height: 1;
+    color: #ffffff;
+    text-align: center;
+    text-style: bold;
+}
+Screen.-short #nav-grid { height: 8; grid-gutter: 0 1; margin-bottom: 0; }
+Screen.-short .nav-card { height: 4; }
+Screen.-short #recent { min-height: 3; }
+Screen.-short .section-title { height: 1; }
+Screen.-short #recent-empty { height: 1; }
